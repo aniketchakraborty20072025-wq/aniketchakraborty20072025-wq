@@ -156,7 +156,7 @@ This is not simply a book about becoming rich. It is about building sustainable 
 When I'm not coding or writing books, you can find me:
 - 🏏 **Cricket:** Cheering for **Mumbai Indians** in the IPL and supporting **New Zealand (Black Caps)** internationally.
 - ⚽ **Football:** Supporting **FC Barcelona** and **Argentina** (*La Albiceleste*).
-- 🎮 **Gaming:** Mastering team tactics and competing in **EA Sports Football (EA FC)**.
+- 🎮 **Gaming:** Mastering team tactics and competing in **EA Sports Football (EaFootball)**.
 - 🎬 **Cinema:** Watching films across genres and admiring storytelling, direction, and VFX.
 
 ---
