@@ -2,7 +2,7 @@
 
   # Hi there, I'm Aniket Chakraborty! 👋
   
-  **B.Tech CSE (AI & ML) Student | Aspiring AI Engineer | Published Author on Amazon KDP**
+  **B.Tech CSE (AI & ML) Student | Published Author on Amazon KDP**
 
   [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Site-0077B5?style=for-the-badge)](https://aniketchakraborty20072025-wq.github.io/Resume/)
   [![Book 1](https://img.shields.io/badge/📖_Book_1-The_Destiny_Blueprint-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HRVVZPLV)
@@ -16,14 +16,13 @@
 
 ### 👨‍💻 About Me
 
-Hello! I'm **Aniket Chakraborty**, an aspiring Artificial Intelligence & Machine Learning engineer currently pursuing my **B.Tech in Computer Science & Engineering (AI/ML)** at **DY Patil University (Intellipaat School of Technology)**. 
+Hello! I'm **Aniket Chakraborty**, currently pursuing my **B.Tech in Computer Science & Engineering (AI/ML)** at **DY Patil University (Intellipaat School of Technology)**. 
 
-Beyond building intelligent algorithms and modern web prototypes, I am a **published author on Amazon KDP** with three books exploring human psychology, self-mastery, business mindset, and lasting wealth.
+Alongside my studies and web development work, I am a **published author on Amazon KDP** with three books exploring human psychology, self-mastery, business mindset, and lasting wealth.
 
-- 🔭 **Currently Studying:** Machine Learning Algorithms, Data Structures, AI, and Software Engineering.
+- 🔭 **Currently Studying:** B.Tech CSE (AI/ML) at DY Patil University.
 - ✍️ **Published Author:** Author of ***The Destiny Blueprint***, ***Defeat Your Inner Villain***, and ***The Marwadi Business Mind*** on **Amazon Kindle Direct Publishing (KDP)**.
-- 🌱 **Currently Learning:** Advanced Python, Deep Learning frameworks, and Full-Stack Web Development.
-- 💬 **Ask me about:** AI/ML concepts, web prototyping, mindset & personal growth, financial principles, or football tactics!
+- 💬 **Ask me about:** HTML, CSS, JavaScript, Python, Mathematics, mindset & personal growth, financial principles, or football tactics!
 - ⚡ **Fun Fact:** Die-hard fan of **Mumbai Indians** (IPL), **New Zealand** (Black Caps), **FC Barcelona**, and **Argentina**!
 
 ---
@@ -126,23 +125,19 @@ This is not simply a book about becoming rich. It is about building sustainable 
 
 ---
 
-### 🛠️ Technical Skills & Core Strengths
+### 🛠️ Technical Skills
 
-#### **Core Engineering & Tech**
+![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Artificial Intelligence](https://img.shields.io/badge/AI_&_Machine_Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Mathematics](https://img.shields.io/badge/Mathematics-4B0082?style=for-the-badge&logo=academia&logoColor=white)
 
-- **Python & Logic Building:** Foundational programming, problem-solving, and algorithmic thinking.
-- **AI & Machine Learning:** Actively exploring supervised/unsupervised learning and intelligent models.
-- **Modern Web Prototyping:** Intermediate skills in building interactive, 3D-styled web resumes and interfaces.
-
-#### **Soft Skills & Mindset**
-- 🧠 **Analytical Thinking** & **Systems Mindset**
-- 🤝 **Team Collaboration** & **Quick Adaptability**
+- **HTML**
+- **CSS**
+- **JavaScript**
+- **Python**
+- **Mathematics**
 
 ---
 
@@ -150,9 +145,9 @@ This is not simply a book about becoming rich. It is about building sustainable 
 
 | Qualification | Institution / Board | Highlights & Score |
 | :--- | :--- | :--- |
-| **B.Tech in CSE (AI/ML)** | DY Patil University *(Intellipaat School of Technology)* | **Currently Pursuing** — Focus on AI, ML & Software Engineering |
-| **Senior Secondary (Class 12th)** | Higher Secondary Education *(Science Stream)* | **73.2%** — Strong core in Computer Science & Mathematics |
-| **Secondary School (Class 10th)** | Secondary Board Examination | **75.5%** — Solid foundation in Physics, Math & Geography |
+| **B.Tech in CSE (AI/ML)** | DY Patil University *(Intellipaat School of Technology)* | **Currently Pursuing** |
+| **Senior Secondary (Class 12th)** | Higher Secondary Education *(Science Stream)* | **73.2%** — Computer Science & Mathematics |
+| **Secondary School (Class 10th)** | Secondary Board Examination | **75.5%** — Physics, Math & Geography |
 
 ---
 
