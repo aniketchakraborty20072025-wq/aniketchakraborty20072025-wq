@@ -4,7 +4,7 @@
   
   **B.Tech CSE (AI & ML) Student | Published Author on Amazon KDP**
 
-  [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Site-0077B5?style=for-the-badge)](https://aniketchakraborty20072025-wq.github.io/Resume/)
+  [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Site-0077B5?style=for-the-badge)](http://aniketchakraborty20072025-wq.github.io/aniketchakraborty20072025-wq/)
   [![Book 1](https://img.shields.io/badge/📖_Book_1-The_Destiny_Blueprint-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HRVVZPLV)
   [![Book 2](https://img.shields.io/badge/📖_Book_2-Defeat_Your_Inner_Villain-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HS4RYG26)
   [![Book 3](https://img.shields.io/badge/📖_Book_3-The_Marwadi_Business_Mind-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HKWZJ4LH)
