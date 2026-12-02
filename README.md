@@ -12,7 +12,7 @@
 <img src="https://img.shields.io/badge/✉️%20Email%20Me-EC4899?style=for-the-badge" />
 </a>
 
-<a href="https://www.amazon.com/dp/B0H74YNZ8C">
+<a href="https://www.amazon.com/stores/Aniket-Chakraborty/author/B0HRX39PFJ/allbooks?ccs_id=27d827ec-9074-40f1-aa07-18b5d12fbdd9">
 <img src="https://img.shields.io/badge/📚%20My%20Books-FF9900?style=for-the-badge&logo=amazon&logoColor=white" />
 </a>
 
@@ -64,6 +64,18 @@ Writing code is not only about making something work. I like thinking about:
 - How a project can be improved after the first version
 
 For me, **building something from nothing is one of the most enjoyable parts of technology.**
+
+---
+
+💻 What I Build & Work With
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Mathematics-8B5CF6?style=for-the-badge&logoColor=white"/> <img src="https://img.shields.io/badge/AI%2FML-EC4899?style=for-the-badge&logoColor=white"/>
+
+</p>
+
+🌐 I enjoy building websites, interactive interfaces, and practical projects using HTML, CSS and JavaScript, while continuously developing my Python, mathematics and AI/ML skills.
 
 ---
 
@@ -163,7 +175,7 @@ When I'm not coding or writing, I enjoy following sports and entertainment.
 
 ⚽ **Football** — FC Barcelona & Argentina
 
-🎮 **Gaming** — EA Sports Football
+🎮 **Gaming** — EaFootball
 
 🎬 **Cinema** — storytelling, direction and VFX
 
