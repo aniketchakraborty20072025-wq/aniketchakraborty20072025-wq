@@ -1,75 +1,78 @@
-# 🌌 Hi there, I'm Aniket Chakraborty! 👋
+\<!-- ═══════════════════════════════════════════════════════════════════════ -->
+
+\<!--                    ANIKET CHAKRABORTY — GITHUB                       -->
+
+\<!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 \<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:0072FF,100:7F00FF&height=220&section=header&text=Aniket%20Chakraborty&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=0:00C6FF,50:0072FF,100:7F00FF\&height=220\&section=header\&text=Aniket%20Chakraborty\&fontSize=45\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)"/>
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,25:172554,55:2563EB,80:7C3AED,100\:EC4899&height=240&section=header&text=ANIKET%20CHAKRABORTY&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=B.Tech%20CSE%20(AI%20%2F%20ML)%20%7C%20Developer%20%7C%20Author&descAlignY=55&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,25:172554,55:2563EB,80:7C3AED,100\:EC4899\&height=240\&section=header\&text=ANIKET%20CHAKRABORTY\&fontSize=46\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=35\&desc=B.Tech%20CSE%20\(AI%20%2F%20ML\)%20%7C%20Developer%20%7C%20Author\&descAlignY=55\&descSize=18)"/>
 \</p>
 
-\<h3 align="center">
-&#x20; 💻 B.Tech CSE (AI & ML) Student \&nbsp;•\&nbsp;
-&#x20; 🤖 AI/ML Enthusiast \&nbsp;•\&nbsp;
-&#x20; ✍️ Published Author
-\</h3>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Computer+Science+%7C+AI+%2F+ML;Web+Developer+%7C+Problem+Solver;Amazon+KDP+Published+Author;Building+Ideas+Into+Real+Projects;Code+%E2%80%A2+Create+%E2%80%A2+Learn+%E2%80%A2+Build](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=21\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Computer+Science+%7C+AI+%2F+ML;Web+Developer+%7C+Problem+Solver;Amazon+KDP+Published+Author;Building+Ideas+Into+Real+Projects;Code+%E2%80%A2+Create+%E2%80%A2+Learn+%E2%80%A2+Build)"/>
+\</p>
 
 \<p align="center">
 &#x20; \<a href="[https://aniketchakraborty20072025-wq.github.io/Resume/](https://aniketchakraborty20072025-wq.github.io/Resume/)">
-&#x20;   \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit%20Website-00C6FF?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit%20Website-00C6FF?style=for-the-badge)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/🌐%20VISIT%20PORTFOLIO-2563EB?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐%20VISIT%20PORTFOLIO-2563EB?style=for-the-badge\&logoColor=white)"/>
 &#x20; \</a>
+&#x20; \&nbsp;
 &#x20; \<a href="mailto\:aniketchakraborty20072025\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/📧\_Email-Contact%20Me-FF4B91?style=for-the-badge](https://img.shields.io/badge/📧_Email-Contact%20Me-FF4B91?style=for-the-badge)"/>
+&#x20;   \<img src="[https://img.shields.io/badge/📧%20EMAIL%20ME-EC4899?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/📧%20EMAIL%20ME-EC4899?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
 &#x20; \</a>
-&#x20; \<a href="[https://www.amazon.com/dp/B0HRVVZPLV](https://www.amazon.com/dp/B0HRVVZPLV)">
-&#x20;   \<img src="[https://img.shields.io/badge/📚\_Books-Amazon%20KDP-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📚_Books-Amazon%20KDP-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
+&#x20; \&nbsp;
+&#x20; \<a href="[https://www.amazon.com/dp/B0H74YNZ8C](https://www.amazon.com/dp/B0H74YNZ8C)">
+&#x20;   \<img src="[https://img.shields.io/badge/📚%20MY%20BOOKS-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📚%20MY%20BOOKS-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
 &#x20; \</a>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=aniketchakraborty20072025-wq&label=Profile%20Views&color=7F00FF&style=for-the-badge](https://komarev.com/ghpvc/?username=aniketchakraborty20072025-wq\&label=Profile%20Views\&color=7F00FF\&style=for-the-badge)"/>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=aniketchakraborty20072025-wq&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge](https://komarev.com/ghpvc/?username=aniketchakraborty20072025-wq\&label=PROFILE%20VIEWS\&color=7C3AED\&style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/github/followers/aniketchakraborty20072025-wq?label=FOLLOWERS&style=for-the-badge&color=06B6D4](https://img.shields.io/github/followers/aniketchakraborty20072025-wq?label=FOLLOWERS\&style=for-the-badge\&color=06B6D4)"/>
 \</p>
 
 ---
 
-## 🧑‍💻 About Me
+# 🟦 `./identity`
 
 \<table>
 \<tr>
-\<td width="60%">
+\<td width="62%" valign="top">
 
-### 🚀 Who Am I?
+## 👋 Hello, I'm Aniket
 
-Hello! I'm **Aniket Chakraborty**, a **B.Tech Computer Science & Engineering (AI/ML)** student at **DY Patil University (Intellipaat School of Technology)**.
+🎓 **B.Tech CSE (AI/ML) Student**
+💻 **Web Developer**
+🤖 **AI/ML Enthusiast**
+✍️ **Amazon KDP Published Author**
 
-I'm interested in building technology, learning artificial intelligence, developing web applications, and writing books.
+I'm interested in combining **technology, artificial intelligence, creativity, and writing** to build things that are useful, interesting, and meaningful.
 
-Alongside my technical journey, I am a **published Amazon KDP author** with books spanning:
-
-🧠 **Psychology & Self-Discovery**
-🔥 **Self-Mastery & Personal Growth**
-💰 **Business & Financial Mindset**
-❤️ **Romance & Storytelling**
-
-### 🎯 Current Focus
+Currently, I'm focused on improving my foundations in:
 
 - 🤖 Artificial Intelligence & Machine Learning
-- 🌐 Web Development
+- 🌐 Front-End Web Development
 - 🐍 Python Programming
-- 📊 Mathematics
-- 🚀 Building real-world projects
-- ✍️ Writing & publishing books
-- 🧠 Personal development
+- 📐 Mathematics
+- 🧠 Problem Solving
+- 🚀 Real-World Project Development
 
 \</td>
 
-\<td width="40%" align="center">
+\<td width="38%" align="center">
 
-\<img src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" width="300"/>
+### ⚡ CURRENT MODE
 
+\<img src="[https://img.shields.io/badge/STATUS-BUILDING-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-BUILDING-22C55E?style=for-the-badge)"/>
 \<br>\<br>
 
-\<img src="[https://img.shields.io/badge/AI%20%2F%20ML-🤖-7F00FF?style=for-the-badge](https://img.shields.io/badge/AI%20%2F%20ML-🤖-7F00FF?style=for-the-badge)"/>
-\<br>
-\<img src="[https://img.shields.io/badge/Web%20Development-🌐-00C6FF?style=for-the-badge](https://img.shields.io/badge/Web%20Development-🌐-00C6FF?style=for-the-badge)"/>
-\<br>
-\<img src="[https://img.shields.io/badge/Author-✍️-FF4B91?style=for-the-badge](https://img.shields.io/badge/Author-✍️-FF4B91?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-7C3AED?style=for-the-badge](https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-7C3AED?style=for-the-badge)"/>
+\<br>\<br>
+
+\<img src="[https://img.shields.io/badge/WEB-DEV-06B6D4?style=for-the-badge](https://img.shields.io/badge/WEB-DEV-06B6D4?style=for-the-badge)"/>
+\<br>\<br>
+
+\<img src="[https://img.shields.io/badge/AUTHOR-4%20BOOKS-F97316?style=for-the-badge](https://img.shields.io/badge/AUTHOR-4%20BOOKS-F97316?style=for-the-badge)"/>
 
 \</td>
 \</tr>
@@ -77,256 +80,306 @@ Alongside my technical journey, I am a **published Amazon KDP author** with book
 
 ---
 
-# 🧠 My Tech Stack
+# 🧩 `./stack`
 
-### 🌐 Web Development
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" />
-\</p>
-
-### 🤖 Programming & AI
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
-\</p>
-
-### 🧰 Tools & Platforms
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
-
----
-
-# 📚 Published Books
+### 💻 Languages & Core
 
 \<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/📚\_AMAZON_KDP-4_PUBLISHED_BOOKS-FF9900?style=for-the-badge](https://img.shields.io/badge/📚_AMAZON_KDP-4_PUBLISHED_BOOKS-FF9900?style=for-the-badge)"/>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,python&theme=dark](https://skillicons.dev/icons?i=html,css,js,python\&theme=dark)" />
+\</p>
+
+### 🌐 Web Technologies
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" />
+\</p>
+
+### 🤖 AI / ML & Development
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,git,github,vscode\&theme=dark)" />
+\</p>
+
+### 🛠️ Technology Map
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)"/> \</p>
+
+---
+
+# 📊 `./activity`
+
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=aniketchakraborty20072025-wq&bg_color=0B1120&color=38BDF8&line=7C3AED&point=EC4899&area=true&hide_border=true&custom_title=Aniket%20Chakraborty%20%E2%80%94%20Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=aniketchakraborty20072025-wq\&bg_color=0B1120\&color=38BDF8\&line=7C3AED\&point=EC4899\&area=true\&hide_border=true\&custom_title=Aniket%20Chakraborty%20%E2%80%94%20Contribution%20Activity)"/> \</p>
+
+---
+
+# 📈 `./github`
+
+\<p align="center">   \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=aniketchakraborty20072025-wq&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0B1120&title_color=38BDF8&icon_color=EC4899&text_color=CBD5E1&ring_color=7C3AED](https://github-readme-stats.vercel.app/api?username=aniketchakraborty20072025-wq\&show_icons=true\&hide_border=true\&theme=tokyonight\&bg_color=0B1120\&title_color=38BDF8\&icon_color=EC4899\&text_color=CBD5E1\&ring_color=7C3AED)"/>   \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aniketchakraborty20072025-wq&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=aniketchakraborty20072025-wq\&layout=compact\&hide_border=true\&theme=tokyonight\&bg_color=0B1120\&title_color=38BDF8\&text_color=CBD5E1)"/> \</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=aniketchakraborty20072025-wq&theme=tokyonight&hide_border=true&background=0B1120&ring=7C3AED&fire=EC4899&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=aniketchakraborty20072025-wq\&theme=tokyonight\&hide_border=true\&background=0B1120\&ring=7C3AED\&fire=EC4899\&currStreakLabel=38BDF8)"/>
 \</p>
 
 ---
 
-## 🔵 01 — The Destiny Blueprint
+# 🚀 `./what-i-build`
 
-\<p>
-\<img src="[https://img.shields.io/badge/GENRE-Self--Discovery-00C6FF?style=flat-square](https://img.shields.io/badge/GENRE-Self--Discovery-00C6FF?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/THEME-Mindset-7F00FF?style=flat-square](https://img.shields.io/badge/THEME-Mindset-7F00FF?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/PLATFORM-Amazon_KDP-FF9900?style=flat-square](https://img.shields.io/badge/PLATFORM-Amazon_KDP-FF9900?style=flat-square)"/>
+\<table>
+\<tr>
+\<td align="center" width="25%">
+
+### 🌐
+
+**WEB**
+
+Frontend interfaces
+Interactive websites
+Responsive designs
+JavaScript projects
+
+\</td>
+
+\<td align="center" width="25%">
+
+### 🤖
+
+**AI / ML**
+
+Python
+Machine Learning
+AI concepts
+Mathematics
+
+\</td>
+
+\<td align="center" width="25%">
+
+### ✍️
+
+**WRITING**
+
+Psychology
+Business
+Self-growth
+Romance
+
+\</td>
+
+\<td align="center" width="25%">
+
+### 💡
+
+**IDEAS**
+
+Projects
+Experiments
+Problem solving
+Innovation
+
+\</td> \</tr> \</table>
+
+---
+
+# 📚 `./author`
+
+\<p align="center">
+
+\<img src="[https://img.shields.io/badge/AMAZON%20KDP-PUBLISHED%20AUTHOR-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/AMAZON%20KDP-PUBLISHED%20AUTHOR-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
+
+\<img src="[https://img.shields.io/badge/BOOKS-04-EC4899?style=for-the-badge](https://img.shields.io/badge/BOOKS-04-EC4899?style=for-the-badge)"/>
+
 \</p>
 
-> **"What if your life is being shaped by patterns you never consciously chose?"**
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-**The Destiny Blueprint** explores the hidden architecture behind the way we think, choose, behave, and live.
+### 🔵 The Destiny Blueprint
 
-It examines inherited patterns, identity, beliefs, habits, expectations, and the systems that quietly influence our lives.
+**Genre:** Self-Discovery
+**Themes:** Mindset • Identity • Life Patterns
 
-### 🔎 Core Questions
+A book about understanding the hidden patterns that influence our decisions, identity, habits, and direction in life.
 
-- What beliefs are actually mine?
-- Which parts of my identity did I build for myself?
-- Am I following my own direction?
-- What choices am I repeating without questioning them?
-- What kind of life are my daily systems creating?
+\<a href="[https://www.amazon.com/dp/B0HRVVZPLV](https://www.amazon.com/dp/B0HRVVZPLV)"> \<img src="[https://img.shields.io/badge/VIEW%20BOOK-2563EB?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/VIEW%20BOOK-2563EB?style=for-the-badge\&logo=amazon\&logoColor=white)"/> \</a>
 
-\<p>
-\<a href="[https://www.amazon.com/dp/B0HRVVZPLV](https://www.amazon.com/dp/B0HRVVZPLV)">
-\<img src="[https://img.shields.io/badge/📖\_READ_ON_AMAZON-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📖_READ_ON_AMAZON-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
+\</td>
+
+\<td width="50%" valign="top">
+
+### 🟣 Defeat Your Inner Villain
+
+**Genre:** Personal Growth
+**Themes:** Fear • Discipline • Self-Doubt
+
+A practical exploration of the internal struggles that can prevent people from moving forward.
+
+\<a href="[https://www.amazon.com/dp/B0HS4RYG26](https://www.amazon.com/dp/B0HS4RYG26)">
+\<img src="[https://img.shields.io/badge/VIEW%20BOOK-7C3AED?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/VIEW%20BOOK-7C3AED?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
 \</a>
-\</p>
 
----
+\</td>
+\</tr>
 
-## 🟣 02 — Defeat Your Inner Villain
+\<tr>
+\<td width="50%" valign="top">
 
-\<p>
-\<img src="[https://img.shields.io/badge/FEAR-🔥-FF4B91?style=flat-square](https://img.shields.io/badge/FEAR-🔥-FF4B91?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/DISCIPLINE-💪-7F00FF?style=flat-square](https://img.shields.io/badge/DISCIPLINE-💪-7F00FF?style=flat-square)"/>
-\<img src="[https://img.shields.io/badge/GROWTH-🚀-00C6FF?style=flat-square](https://img.shields.io/badge/GROWTH-🚀-00C6FF?style=flat-square)"/>
-\</p>
+### 🟠 The Marwadi Business Mind
 
-> **"Your biggest battle is often the one happening inside your own mind."**
+**Genre:** Business & Wealth
+**Themes:** Capital • Saving • Reinvestment • Legacy
 
-A practical guide to understanding and overcoming:
+Explores financial discipline, business thinking, calculated risk, reinvestment, reputation, and generational wealth.
 
-🧠 Self-doubt
-😨 Fear
-⏳ Procrastination
-🔄 Overthinking
-📊 Comparison
-🔥 Self-sabotage
-💪 Lack of discipline
-
-### ⚔️ 12 Principles
-
-| #  | Principle                        |
-| -- | -------------------------------- |
-| 01 | Understanding Yourself           |
-| 02 | Taking Responsibility            |
-| 03 | Controlling Negative Thinking    |
-| 04 | Facing Fear                      |
-| 05 | Overcoming Procrastination       |
-| 06 | Developing Discipline            |
-| 07 | Stopping Unhealthy Comparison    |
-| 08 | Learning From Failure            |
-| 09 | Managing Emotions                |
-| 10 | Building a Stronger Identity     |
-| 11 | Improving Your Environment       |
-| 12 | Taking Control of Your Decisions |
-
-\<p> \<a href="[https://www.amazon.com/dp/B0HS4RYG26](https://www.amazon.com/dp/B0HS4RYG26)"> \<img src="[https://img.shields.io/badge/📖\_READ_ON_AMAZON-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📖_READ_ON_AMAZON-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/> \</a> \</p>
-
----
-
-## 🟡 03 — The Marwadi Business Mind
-
-\<p> \<img src="[https://img.shields.io/badge/BUSINESS-💼-FF9900?style=flat-square](https://img.shields.io/badge/BUSINESS-💼-FF9900?style=flat-square)"/> \<img src="[https://img.shields.io/badge/WEALTH-💰-FFD700?style=flat-square](https://img.shields.io/badge/WEALTH-💰-FFD700?style=flat-square)"/> \<img src="[https://img.shields.io/badge/LEGACY-🏛️-7F00FF?style=flat-square](https://img.shields.io/badge/LEGACY-🏛️-7F00FF?style=flat-square)"/> \</p>
-
-> **"Think carefully. Spend intentionally. Save consistently. Reinvest intelligently. Build patiently."**
-
-**The Marwadi Business Mind** explores practical principles surrounding:
-
-💰 Financial discipline
-📈 Compounding
-🏦 Capital allocation
-🎯 Calculated risk
-🤝 Reputation
-🚀 Entrepreneurship
-👨‍👩‍👧‍👦 Generational thinking
-🏛️ Long-term legacy
-
-The book asks:
-
-> **What can you build that continues after you are gone?**
-
-\<p>
 \<a href="[https://www.amazon.com/dp/B0HKWZJ4LH](https://www.amazon.com/dp/B0HKWZJ4LH)">
-\<img src="[https://img.shields.io/badge/📖\_READ_ON_AMAZON-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📖_READ_ON_AMAZON-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/VIEW%20BOOK-F97316?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/VIEW%20BOOK-F97316?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
 \</a>
-\</p>
 
----
+\</td>
 
-# ❤️ 04 — The Love We Had
+\<td width="50%" valign="top">
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/SERIES-The_Love_We_Never_Left_Behind-FF4B91?style=for-the-badge](https://img.shields.io/badge/SERIES-The_Love_We_Never_Left_Behind-FF4B91?style=for-the-badge)"/> \</p>
+### ❤️ The Love We Had
 
-\<p> \<img src="[https://img.shields.io/badge/GENRE-Romance-FF4B91?style=flat-square](https://img.shields.io/badge/GENRE-Romance-FF4B91?style=flat-square)"/> \<img src="[https://img.shields.io/badge/THEME-Teenage_Love-FF69B4?style=flat-square](https://img.shields.io/badge/THEME-Teenage_Love-FF69B4?style=flat-square)"/> \<img src="[https://img.shields.io/badge/STATUS-LIVE-00C853?style=flat-square](https://img.shields.io/badge/STATUS-LIVE-00C853?style=flat-square)"/> \</p>
+**Series:** The Love We Never Left Behind
+**Part:** 01
+**Status:** 🟢 LIVE
 
-> **"Some love stories end. Some simply wait."**
+A teenage romance about friendship, love, shared dreams, changing circumstances, and the last days of school.
 
-**The Love We Had** is the first book in the romantic series:
-
-# 💕 The Love We Never Left Behind
-
-The story follows a young couple through their teenage years, friendship, growing feelings, shared dreams, changing circumstances, and the final days of school.
-
-It explores the memories and emotions of a love that remains meaningful even when life takes two people in different directions.
-
-### 📖 Series
-
-**Series:** *The Love We Never Left Behind*
-**Part 1:** *The Love We Had*
-**Author:** Aniket Chakraborty
-**Status:** 🟢 **LIVE**
-
-\<p>
 \<a href="[https://www.amazon.com/dp/B0H74YNZ8C](https://www.amazon.com/dp/B0H74YNZ8C)">
-\<img src="[https://img.shields.io/badge/❤️\_READ_THE_LOVE_WE_HAD-FF4B91?style=for-the-badge](https://img.shields.io/badge/❤️_READ_THE_LOVE_WE_HAD-FF4B91?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/VIEW%20BOOK-EC4899?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/VIEW%20BOOK-EC4899?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
 \</a>
 
-\<a href="[https://kdp.amazon.com/action/dualbookshelf.viewungroupedseries/series/GHX6PDSWDYC](https://kdp.amazon.com/action/dualbookshelf.viewungroupedseries/series/GHX6PDSWDYC)">
-\<img src="[https://img.shields.io/badge/📚\_VIEW_SERIES-7F00FF?style=for-the-badge](https://img.shields.io/badge/📚_VIEW_SERIES-7F00FF?style=for-the-badge)"/>
+\</td>
+\</tr>
+\</table>
+
+\<p align="center">
+&#x20; \<a href="[https://kdp.amazon.com/action/dualbookshelf.viewungroupedseries/series/GHX6PDSWDYC](https://kdp.amazon.com/action/dualbookshelf.viewungroupedseries/series/GHX6PDSWDYC)">
+&#x20;   \<img src="[https://img.shields.io/badge/📖%20EXPLORE%20THE%20LOVE%20WE%20NEVER%20LEFT%20BEHIND-EC4899?style=for-the-badge](https://img.shields.io/badge/📖%20EXPLORE%20THE%20LOVE%20WE%20NEVER%20LEFT%20BEHIND-EC4899?style=for-the-badge)"/>
+&#x20; \</a>
+\</p>
+
+---
+
+# 🎓 `./education`
+
+\<p align="center">
+
+| 🎓 Qualification            | 🏫 Institution              |    📊 Result    |
+| :-------------------------- | :-------------------------- | :-------------: |
+| 🤖 **B.Tech CSE (AI/ML)**   | DY Patil University         | 🟢 **Pursuing** |
+| 💻 **Class 12th — Science** | Higher Secondary Education  |    **73.2%**    |
+| 📚 **Class 10th**           | Secondary Board Examination |    **75.5%**    |
+
+\</p>
+
+---
+
+# 🏆 `./interests`
+
+\<p align="center">
+
+\<img src="[https://img.shields.io/badge/🏏%20CRICKET-Mumbai%20Indians-2563EB?style=for-the-badge](https://img.shields.io/badge/🏏%20CRICKET-Mumbai%20Indians-2563EB?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/🏏%20INTERNATIONAL-New%20Zealand-111827?style=for-the-badge](https://img.shields.io/badge/🏏%20INTERNATIONAL-New%20Zealand-111827?style=for-the-badge)"/>
+\<br>\<br>
+\<img src="[https://img.shields.io/badge/⚽%20FOOTBALL-FC%20Barcelona-A50044?style=for-the-badge](https://img.shields.io/badge/⚽%20FOOTBALL-FC%20Barcelona-A50044?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/🇦🇷%20NATIONAL-Argentina-38BDF8?style=for-the-badge](https://img.shields.io/badge/🇦🇷%20NATIONAL-Argentina-38BDF8?style=for-the-badge)"/>
+\<br>\<br>
+\<img src="[https://img.shields.io/badge/🎮%20GAMING-EA%20Sports%20Football-7C3AED?style=for-the-badge](https://img.shields.io/badge/🎮%20GAMING-EA%20Sports%20Football-7C3AED?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/🎬%20CINEMA-Storytelling%20%26%20VFX-EC4899?style=for-the-badge](https://img.shields.io/badge/🎬%20CINEMA-Storytelling%20%26%20VFX-EC4899?style=for-the-badge)"/>
+
+\</p>
+
+---
+
+# 💼 `./profile`
+
+\<table>
+\<tr>
+\<td align="center">
+
+### 🎓
+
+**STUDENT**
+
+B.Tech
+CSE — AI/ML
+
+\</td>
+
+\<td align="center">
+
+### 💻
+
+**DEVELOPER**
+
+Web Development
+Python • JavaScript
+
+\</td>
+
+\<td align="center">
+
+### 🤖
+
+**EXPLORER**
+
+AI
+Machine Learning
+Mathematics
+
+\</td>
+
+\<td align="center">
+
+### ✍️
+
+**AUTHOR**
+
+4 Published Books
+Amazon KDP
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+# 📬 `./contact`
+
+\<p align="center">
+
+### Have an idea, project, opportunity, or simply want to say hello?
+
+\<br>
+
+\<a href="mailto\:aniketchakraborty20072025\@gmail.com">
+\<img src="[https://img.shields.io/badge/📧%20aniketchakraborty20072025%40gmail.com-EC4899?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/📧%20aniketchakraborty20072025%40gmail.com-EC4899?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
 \</a>
-\</p>
 
----
+\<br>\<br>
 
-# ✍️ My Author Journey
+\<a href="[https://aniketchakraborty20072025-wq.github.io/Resume/](https://aniketchakraborty20072025-wq.github.io/Resume/)">
+\<img src="[https://img.shields.io/badge/🌐%20VISIT%20MY%20PORTFOLIO-06B6D4?style=for-the-badge](https://img.shields.io/badge/🌐%20VISIT%20MY%20PORTFOLIO-06B6D4?style=for-the-badge)"/>
+\</a>
 
-```text
-             ┌──────────────────────┐
-             │     THE AUTHOR       │
-             │  ANIKET CHAKRABORTY  │
-             └──────────┬───────────┘
-                        │
-        ┌───────────────┼────────────────┐
-        ↓               ↓                ↓
-   🧠 Psychology    💰 Business      ❤️ Romance
-        │               │                │
-        ↓               ↓                ↓
-  Self-Discovery   Wealth Mindset    Love Stories
-        │               │                │
-        └───────────────┼────────────────┘
-                        ↓
-                 📚 AMAZON KDP
-```
+\<a href="[https://www.amazon.com/dp/B0H74YNZ8C](https://www.amazon.com/dp/B0H74YNZ8C)">
+\<img src="[https://img.shields.io/badge/📚%20VIEW%20MY%20BOOKS-F97316?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📚%20VIEW%20MY%20BOOKS-F97316?style=for-the-badge\&logo=amazon\&logoColor=white)"/>
+\</a>
 
-### 📚 Published
-
-| #     | Book                          | Category             |
-| ----- | ----------------------------- | -------------------- |
-| 🔵 01 | **The Destiny Blueprint**     | 🧠 Self-Discovery    |
-| 🟣 02 | **Defeat Your Inner Villain** | 🔥 Personal Growth   |
-| 🟡 03 | **The Marwadi Business Mind** | 💰 Business & Wealth |
-| ❤️ 04 | **The Love We Had**           | ❤️ Romance           |
-
----
-
-# 🎓 Educational Journey
-
-| 🎓 Qualification          | 🏫 Institution / Board      | 📊 Result             |
-| ------------------------- | --------------------------- | --------------------- |
-| 🤖 **B.Tech CSE (AI/ML)** | DY Patil University         | 🟢 Currently Pursuing |
-| 💻 **Class 12th**         | Higher Secondary Education  | 🟢 **73.2%**          |
-| 📚 **Class 10th**         | Secondary Board Examination | 🟢 **75.5%**          |
-
----
-
-# ⚽ Beyond Coding
-
-### 🏏 Cricket
-
-**Mumbai Indians** 💙
-**New Zealand — Black Caps** 🖤
-
-### ⚽ Football
-
-**FC Barcelona** 🔵🔴
-**Argentina — La Albiceleste** 🇦🇷
-
-### 🎮 Gaming
-
-🎮 EA Sports Football
-🧠 Team tactics
-🏆 Competitive gameplay
-
-### 🎬 Cinema
-
-🎥 Storytelling
-🎬 Direction
-✨ VFX
-🍿 Films across genres
-
----
-
-# 📊 GitHub Analytics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=aniketchakraborty20072025-wq&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api?username=aniketchakraborty20072025-wq\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=15)"/>
 \</p>
 
 \<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aniketchakraborty20072025-wq&layout=compact&theme=tokyonight&hide_border=true&border_radius=15](https://github-readme-stats.vercel.app/api/top-langs/?username=aniketchakraborty20072025-wq\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=15)"/>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=aniketchakraborty20072025-wq&theme=tokyonight&hide_border=true&border_radius=15](https://streak-stats.demolab.com?user=aniketchakraborty20072025-wq\&theme=tokyonight\&hide_border=true\&border_radius=15)"/>
+&#x20; 📱 \<strong>+91 7439796381\</strong>
 \</p>
 
 ---
 
-# 🐍 Contribution Snake
+# 🐍 `./contributions`
 
 \<p align="center">
 
@@ -336,68 +389,27 @@ It explores the memories and emotions of a love that remains meaningful even whe
 
 ---
 
-# 🚀 What I'm Building
-
-```text
-🤖 AI / ML
-   │
-   ├── Machine Learning
-   ├── Artificial Intelligence
-   ├── Python
-   └── Mathematics
-
-🌐 Web Development
-   │
-   ├── HTML
-   ├── CSS
-   ├── JavaScript
-   └── Interactive Web Applications
-
-✍️ Writing
-   │
-   ├── Psychology
-   ├── Self-Development
-   ├── Business
-   └── Romance
-
-🎯 Future
-   │
-   ├── Advanced AI
-   ├── Real-World Projects
-   ├── Research
-   └── Innovation
-```
-
----
-
-# 🤝 Let's Connect
+# 🌌 `./mission`
 
 \<p align="center">
 
-\<a href="[https://aniketchakraborty20072025-wq.github.io/Resume/](https://aniketchakraborty20072025-wq.github.io/Resume/)"> \<img src="[https://img.shields.io/badge/🌐\_PORTFOLIO-00C6FF?style=for-the-badge](https://img.shields.io/badge/🌐_PORTFOLIO-00C6FF?style=for-the-badge)"/> \</a>
+### **Learn deeply. Build boldly. Write meaningfully.**
 
-\<a href="mailto\:aniketchakraborty20072025\@gmail.com"> \<img src="[https://img.shields.io/badge/📧\_EMAIL-FF4B91?style=for-the-badge](https://img.shields.io/badge/📧_EMAIL-FF4B91?style=for-the-badge)"/> \</a>
+\<br>
 
-\<a href="[https://www.amazon.com/dp/B0HRVVZPLV](https://www.amazon.com/dp/B0HRVVZPLV)"> \<img src="[https://img.shields.io/badge/📚\_AMAZON_AUTHOR-FF9900?style=for-the-badge&logo=amazon&logoColor=white](https://img.shields.io/badge/📚_AMAZON_AUTHOR-FF9900?style=for-the-badge\&logo=amazon\&logoColor=white)"/> \</a>
+\<img src="[https://img.shields.io/badge/CODE-06B6D4?style=for-the-badge](https://img.shields.io/badge/CODE-06B6D4?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/LEARN-7C3AED?style=for-the-badge](https://img.shields.io/badge/LEARN-7C3AED?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/CREATE-EC4899?style=for-the-badge](https://img.shields.io/badge/CREATE-EC4899?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/BUILD-F97316?style=for-the-badge](https://img.shields.io/badge/BUILD-F97316?style=for-the-badge)"/>
 
-\</p>
+\<br>\<br>
 
-\<p align="center">
-
-📱 **+91 7439796381**
+**Building technology, exploring AI, writing books, and turning ideas into reality.**
 
 \</p>
 
 ---
 
 \<p align="center">
-
-### 💻 Code • 🤖 Learn • ✍️ Write • 🚀 Build
-
-**"Building technology, writing stories, and continuously building myself."**
-
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:0072FF,100:00C6FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7F00FF,50:0072FF,100:00C6FF\&height=120\&section=footer)"/>
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:EC4899,30:7C3AED,65:2563EB,100:06B6D4&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:EC4899,30:7C3AED,65:2563EB,100:06B6D4\&height=140\&section=footer)"/>
 \</p>
