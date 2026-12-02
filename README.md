@@ -1,27 +1,20 @@
-<div align="center">
+# Hi there, I'm Aniket Chakraborty! 👋
 
-  # Hi there, I'm Aniket Chakraborty! 👋
-  
-  **B.Tech CSE (AI & ML) Student | Published Author on Amazon KDP**
+**B.Tech CSE (AI & ML) Student | Published Author on Amazon KDP**
 
-  [![Portfolio](https://img.shields.io/badge/🌐_Live_Portfolio-Visit_Site-0077B5?style=for-the-badge)](http://aniketchakraborty20072025-wq.github.io/aniketchakraborty20072025-wq/)
-  [![Book 1](https://img.shields.io/badge/📖_Book_1-The_Destiny_Blueprint-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HRVVZPLV)
-  [![Book 2](https://img.shields.io/badge/📖_Book_2-Defeat_Your_Inner_Villain-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HS4RYG26)
-  [![Book 3](https://img.shields.io/badge/📖_Book_3-The_Marwadi_Business_Mind-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HKWZJ4LH)
-  [![Email](https://img.shields.io/badge/📧_Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aniketchakraborty20072025@gmail.com)
-
-</div>
+[Portfolio](http://aniketchakraborty20072025-wq.github.io/aniketchakraborty20072025-wq/) • [Book 1](https://www.amazon.com/dp/B0HRVVZPLV) • [Book 2](https://www.amazon.com/dp/B0HS4RYG26) • [Book 3](https://www.amazon.com/dp/B0HKWZJ4LH) • [Book 4](https://www.amazon.com/dp/B0H74YNZ8C) • [Email](mailto:aniketchakraborty20072025@gmail.com)
 
 ---
 
 ### 👨‍💻 About Me
 
-Hello! I'm **Aniket Chakraborty**, currently pursuing my **B.Tech in Computer Science & Engineering (AI/ML)** at **DY Patil University (Intellipaat School of Technology)**. 
+Hello! I'm **Aniket Chakraborty**, currently pursuing my **B.Tech in Computer Science & Engineering (AI/ML)** at **DY Patil University (Intellipaat School of Technology)**.
 
-Alongside my studies and web development work, I am a **published author on Amazon KDP** with three books exploring human psychology, self-mastery, business mindset, and lasting wealth.
+Alongside my studies and web development work, I am a **published author on Amazon KDP** with four books covering human psychology, self-mastery, business mindset, lasting wealth, and romantic storytelling.
 
 - 🔭 **Currently Studying:** B.Tech CSE (AI/ML) at DY Patil University.
-- ✍️ **Published Author:** Author of ***The Destiny Blueprint***, ***Defeat Your Inner Villain***, and ***The Marwadi Business Mind*** on **Amazon Kindle Direct Publishing (KDP)**.
+- ✍️ **Published Author:** Author of ***The Destiny Blueprint***, ***Defeat Your Inner Villain***, ***The Marwadi Business Mind***, and ***The Love We Had***.
+- 📚 **Current Series:** ***The Love We Never Left Behind***
 - 💬 **Ask me about:** HTML, CSS, JavaScript, Python, Mathematics, mindset & personal growth, financial principles, or football tactics!
 - ⚡ **Fun Fact:** Die-hard fan of **Mumbai Indians** (IPL), **New Zealand** (Black Caps), **FC Barcelona**, and **Argentina**!
 
@@ -29,112 +22,66 @@ Alongside my studies and web development work, I am a **published author on Amaz
 
 ### 📚 Published Books (Amazon KDP)
 
-#### 1. 📖 **[The Destiny Blueprint](https://www.amazon.com/dp/B0HRVVZPLV)**
+#### 1. 📖 [**The Destiny Blueprint**](https://www.amazon.com/dp/B0HRVVZPLV)
+
 *Genre: Self-Discovery, Mindset & Personal Architecture*
 
 > *"What if your life is being shaped by patterns you never consciously chose?"*
 
 **The Destiny Blueprint** is an invitation to look beneath the surface and examine the hidden architecture behind the way we think, choose, behave, and live. It explores inherited patterns, the stories that form our identity, and the daily systems quietly steering our lives—empowering you to read, question, and consciously rebuild your own blueprint.
 
-[![Buy on Amazon](https://img.shields.io/badge/🛒_Get_Your_Copy_on_Amazon-The_Destiny_Blueprint-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HRVVZPLV)
-
-<details>
-<summary><b>✨ Click to read the full book synopsis & core questions</b></summary>
-<br>
-
-Every decision, habit, belief, fear, and expectation leaves a mark on the direction of your life. Some of these patterns are yours. Others were inherited from family, shaped by experiences, reinforced by stories, or built through identities you learned to perform.
-
-Through a journey of self-discovery, this book encourages you to ask deeper questions:
-- *What beliefs are actually mine?*
-- *Which parts of my identity did I build for myself—and which did I build for others?*
-- *Am I following my own direction or someone else's definition of success?*
-- *What choices am I repeating without questioning them?*
-- *What kind of life are my daily systems creating?*
-
-This is not a book about predicting your future—it is about understanding the forces that shape it. **Your past may have influenced the blueprint. Your present gives you the opportunity to examine it. And your choices can help determine what you build next.**
-
-</details>
+[Buy on Amazon](https://www.amazon.com/dp/B0HRVVZPLV)
 
 ---
 
-#### 2. 📖 **[Defeat Your Inner Villain](https://www.amazon.com/dp/B0HS4RYG26)**
+#### 2. 📖 [**Defeat Your Inner Villain**](https://www.amazon.com/dp/B0HS4RYG26)
+
 *Themes: Fear • Self-Doubt • Procrastination • Overthinking • Comparison • Discipline • Personal Growth*
 
 > *"Your biggest battle is often the one happening inside your own mind."*
 
-**Defeat Your Inner Villain** is a practical guide to understanding and overcoming the internal struggles—fear, self-doubt, procrastination, overthinking, and self-sabotaging habits—that quietly hold you back. Built around **12 actionable principles**, it focuses on learning how to move forward and build a stronger mindset even when fear and doubt are present.
+**Defeat Your Inner Villain** is a practical guide to understanding and overcoming internal struggles such as fear, self-doubt, procrastination, overthinking, and self-sabotaging habits. Built around **12 actionable principles**, it focuses on learning how to move forward and build a stronger mindset even when fear and doubt are present.
 
-[![Buy on Amazon](https://img.shields.io/badge/🛒_Get_Your_Copy_on_Amazon-Defeat_Your_Inner_Villain-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HS4RYG26)
-
-<details>
-<summary><b>✨ Click to read the full book synopsis & 12 core areas</b></summary>
-<br>
-
-Everyone has moments when fear holds them back, doubt makes them hesitate, procrastination delays their goals, and negative thinking makes them question themselves. Your inner villain is not a real person or a monster—it represents the thoughts, fears, habits, excuses, insecurities, and self-sabotaging patterns that prevent you from moving forward.
-
-This book presents **12 practical principles** to help you recognize those patterns and build a stronger mindset:
-1. Understanding yourself
-2. Taking responsibility
-3. Controlling negative thinking
-4. Facing fear
-5. Overcoming procrastination
-6. Developing discipline
-7. Stopping unhealthy comparison
-8. Learning from failure
-9. Managing emotions
-10. Building a stronger identity
-11. Improving your environment
-12. Taking control of your decisions
-
-You don't need to become perfect, and you don't need to eliminate every negative thought—you need to become stronger than the thoughts that keep stopping you.
-
-**Small decisions create habits. Habits shape your character. And your character shapes the direction of your life.**
-
-*The battle is within you. The choice is yours. It's time to defeat your inner villain.*
-
-</details>
+[Buy on Amazon](https://www.amazon.com/dp/B0HS4RYG26)
 
 ---
 
-#### 3. 📖 **[The Marwadi Business Mind](https://www.amazon.com/dp/B0HKWZJ4LH)**
+#### 3. 📖 [**The Marwadi Business Mind**](https://www.amazon.com/dp/B0HKWZJ4LH)
+
 *Themes: Business Mindset • Financial Discipline • Capital Allocation • Compounding • Generational Legacy*
 
 > *"Think carefully. Spend intentionally. Save consistently. Reinvest intelligently. Build patiently. And create something that lasts."*
 
-**The Marwadi Business Mind** explores the mindset and financial principles behind building wealth that lasts. Drawing inspiration from long-standing Marwadi commercial traditions, it examines practical ideas on earning, saving, reinvestment, calculated risk, reputation, and generational legacy that can be applied by students, entrepreneurs, investors, and families alike.
+**The Marwadi Business Mind** explores practical financial and business principles inspired by long-standing Marwadi commercial traditions, including earning, saving, reinvestment, calculated risk, reputation, entrepreneurship, and generational thinking.
 
-[![Buy on Amazon](https://img.shields.io/badge/🛒_Get_Your_Copy_on_Amazon-The_Marwadi_Business_Mind-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://www.amazon.com/dp/B0HKWZJ4LH)
+[Buy on Amazon](https://www.amazon.com/dp/B0HKWZJ4LH)
 
-<details>
-<summary><b>✨ Click to read the full book synopsis & core principles</b></summary>
-<br>
+---
 
-Drawing inspiration from long-standing Marwadi commercial traditions, this book looks beyond stereotypes to examine practical ideas that can be applied by anyone—students, entrepreneurs, professionals, investors, business owners, and families.
+#### 4. ❤️ [**The Love We Had**](https://www.amazon.com/dp/B0H74YNZ8C)
 
-From mindset and financial discipline to earning, saving, and reinvestment, the book explores how ordinary decisions can compound into lasting wealth. It examines:
-- Calculated risk and intelligent capital allocation
-- Reputation, relationships, and entrepreneurship
-- The ability to recognize real opportunities
-- Family businesses, succession, and generational thinking
+*Part of the Series: **The Love We Never Left Behind***
 
-It asks an important question: ***What can you build that continues after you are gone?***
+> *"Some love stories end. Some simply wait."*
 
-This is not simply a book about becoming rich. It is about building sustainable wealth, protecting what you create, developing the next generation, and turning money, knowledge, relationships, and values into something that can endure.
+**The Love We Had** is the first book in ***The Love We Never Left Behind*** series, following a young love story shaped by friendship, growing feelings, shared dreams, changing circumstances, and the final days of school.
 
-</details>
+The story explores the emotions of teenage love and the memories that remain long after a chapter of life comes to an end.
+
+**Series:** *The Love We Never Left Behind*  
+**Part:** *The Love We Had*  
+**Status:** 🟢 **Live on Amazon KDP**
+
+[Read / Buy on Amazon](https://www.amazon.com/dp/B0H74YNZ8C)
+
+[View the series on Amazon KDP](https://kdp.amazon.com/action/dualbookshelf.viewungroupedseries/series/GHX6PDSWDYC)
 
 ---
 
 ### 🛠️ Technical Skills
 
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Mathematics](https://img.shields.io/badge/Mathematics-4B0082?style=for-the-badge&logo=academia&logoColor=white)
-
-- **HTML**
-- **CSS**
+- **HTML5**
+- **CSS3**
 - **JavaScript**
 - **Python**
 - **Mathematics**
@@ -143,8 +90,8 @@ This is not simply a book about becoming rich. It is about building sustainable 
 
 ### 🎓 Educational Journey
 
-| Qualification | Institution / Board | Highlights & Score |
-| :--- | :--- | :--- |
+| **Qualification** | **Institution / Board** | **Highlights & Score** |
+|---|---|---|
 | **B.Tech in CSE (AI/ML)** | DY Patil University *(Intellipaat School of Technology)* | **Currently Pursuing** |
 | **Senior Secondary (Class 12th)** | Higher Secondary Education *(Science Stream)* | **73.2%** — Computer Science & Mathematics |
 | **Secondary School (Class 10th)** | Secondary Board Examination | **75.5%** — Physics, Math & Geography |
@@ -154,27 +101,37 @@ This is not simply a book about becoming rich. It is about building sustainable 
 ### ⚽ Beyond Coding: Sports & Hobbies
 
 When I'm not coding or writing books, you can find me:
+
 - 🏏 **Cricket:** Cheering for **Mumbai Indians** in the IPL and supporting **New Zealand (Black Caps)** internationally.
 - ⚽ **Football:** Supporting **FC Barcelona** and **Argentina** (*La Albiceleste*).
-- 🎮 **Gaming:** Mastering team tactics and competing in **EA Sports Football (EaFootball)**.
+- 🎮 **Gaming:** Mastering team tactics and competing in **EA Sports Football (EAFC / EA Sports FC)**.
 - 🎬 **Cinema:** Watching films across genres and admiring storytelling, direction, and VFX.
 
 ---
 
 ### 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aniketchakraborty20072025-wq&show_icons=true&theme=tokyonight" alt="Aniket's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniketchakraborty20072025-wq&layout=compact&theme=tokyonight" alt="Top Languages" height="165" />
-</div>
+![Aniket's GitHub Stats](https://github-readme-stats.vercel.app/api?username=aniketchakraborty20072025-wq&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aniketchakraborty20072025-wq&layout=compact&theme=tokyonight)
 
 ---
 
 ### 🤝 Connect With Me
 
-- 🌐 **3D Portfolio Website:** [aniketchakraborty20072025-wq.github.io/Resume](https://aniketchakraborty20072025-wq.github.io/Resume/)
+- 🌐 **Portfolio:** [aniketchakraborty20072025-wq.github.io/Resume](https://aniketchakraborty20072025-wq.github.io/Resume/)
 - 📚 **Book 1:** [*The Destiny Blueprint* on Amazon](https://www.amazon.com/dp/B0HRVVZPLV)
 - 📚 **Book 2:** [*Defeat Your Inner Villain* on Amazon](https://www.amazon.com/dp/B0HS4RYG26)
 - 📚 **Book 3:** [*The Marwadi Business Mind* on Amazon](https://www.amazon.com/dp/B0HKWZJ4LH)
+- ❤️ **Book 4:** [*The Love We Had* on Amazon](https://www.amazon.com/dp/B0H74YNZ8C)
+- 📖 **Series:** [*The Love We Never Left Behind* on Amazon KDP](https://kdp.amazon.com/action/dualbookshelf.viewungroupedseries/series/GHX6PDSWDYC)
 - 📧 **Email:** [aniketchakraborty20072025@gmail.com](mailto:aniketchakraborty20072025@gmail.com)
 - 📱 **Phone:** +91 7439796381
+
+---
+
+### ✨ Author & Developer
+
+**Code. Create. Write. Learn. Build.**
+
+> *Building technology, writing stories, and continuously building myself.*
